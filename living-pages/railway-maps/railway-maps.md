@@ -71,6 +71,12 @@ The [**National Rail Station and Accessibility Info**](https://railmap.nationalr
 
 [**World Train Map**](https://worldtrainmap.com) is a lovely <abbr title="OpenStreetMap" tabindex="-1">OSM</abbr>-based map showing a curated list of train journeys from around the world. The attention to detail is fantastic, I love the history and descriptions for each route, as well as being able to compare speed, passenger numbers and distance. The route map is beautiful and easy to understand, and the whole website is very surprisingly well made and pleasant to use. I could spend many hours looking through this and learning lots as I go. Helpfully there's also a button to show <abbr title="OpenStreetMap" tabindex="-1">OSM</abbr> routes which aren't included in the map.
 
+### Rail Passenger Flow
+
+<img alt="Map of Great Britain overlaid with railway lines. The line thickness is proportional to the 2024-25 passenger count. Large cities appear as white circles with lines coming out of them. London is the largest by a long way, with the thickest lines being the West and East Coast Mainlines, which generally reduce in thickness as they go further North." src="routes/rail-passenger-flow-2024-25.avif" loading="lazy">
+
+Will Deakin's [**Rail Passenger Flow**](https://github.com/anisotropi4/kingfisher) is an incredible visualisation of passenger counts on the <abbr title="Great Britain" tabindex="-1">GB</abbr> rail network. I love data as much as I love maps, and this the perfect combination of the two. It's fun figuring out which blobs are which cities/towns, and seeing where traffic picks up or drops off along a route. London dominantes the map, but other areas are equally interesting. There's a version of this map for every year since 2018-19 - the Covid drop is very noticeable - and there're also maps for [each individual station](https://github.com/anisotropi4/kingfisher/tree/main/image), highlighting local transport patterns.
+
 ### Chronotrains
 
 <img alt="Chronotrains showing how far you can go from Paris in 12 hours. The green area goes from Scotland to Poland, Hungary and Spain, with expanding areas from the point showing where further individual stations are that you can reach." src="routes/chronotrains.avif" loading="lazy">
