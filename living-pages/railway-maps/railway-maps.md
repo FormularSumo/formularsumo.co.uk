@@ -113,9 +113,9 @@ Will Deakin's [**Rail Passenger Flow**](https://github.com/anisotropi4/kingfishe
 
 ### One Day on Rails
 
-<img alt="One Day on Rails for France/Benelux/Germany/Switzerland at 7:42 in the morning. Trains are primarily colour-coded into high-speed, intercity, and regional. The largest concentration is around Paris, mostly of regional trains, though aside from Paris France has fewer trains on average than each of the other countries. Germany has lots of regional, while the Benelux countries and Switzerland have a higher proportion of intercity trains. The chart shows that this is the time of day with most trains, with a second lower peak in the afternoon." src="live/one-day-on-rails.avif" loading="lazy">
+<img alt="One Day on Rails for Western Europe at 7:19 in the morning. Trains are primarily colour-coded into high-speed, intercity, and regional. The largest concentration is around London and Paris, though Benelux and Switzerland have the highest concentration of trains overall, followed by Germany. The chart shows that this is the time of day with most trains, with a second lower peak in the afternoon." src="live/one-day-on-rails-2.avif" loading="lazy">
 
-[**One Day on Rails**](https://chillchamp1.github.io/github.io) is a fabulous map showing a timelapse of all train movements in a day, with a few different European countries, the US, and some metro systems to choose from. It's not live, but uses current data. Trains are coloured according to their type (high-speed, regional, sleeper trains, etc), and it's a great way of seeing which areas get more trains and which types, and how quickly/where they tend to go. It's also interesting seeing when the peaks are, and which services carry on overnight.
+[**One Day on Rails**](https://chillchamp1.github.io/github.io) is a fabulous map showing a timelapse of all train movements in a day, with many European countries, the US, and some metro systems to choose from. It's not live, but uses recent data. Trains are coloured according to their type (high-speed, intercity, regional, sleeper), and it's a great way of seeing which areas get more trains and which types, and how quickly/where they tend to go. It's also interesting seeing when the peaks are, and which services carry on overnight.
 
 ## Historical
 
