@@ -25,12 +25,12 @@ footnotes: [
     ]
 ---
 
-According to the [latest government statistics](https://www.gov.uk/government/statistics/transport-statistics-great-britain-2024/transport-statistics-great-britain-2023-domestic-travel#:~:text=TSGB0101%20and%20TSGB0102.-,Of%20the,-799%20billion%20passenger), 90% of the distance travelled in Great Britain takes place by road: 85% by private vehicles, 4% by bus and coach, and 1% by motorbikes and pedal bikes, while the remaining tenth is made up by rail (9%) and air (1%). This is a marked change from just a century ago, and this rise in car-centric transport and lifestyle has drastically changed our movement patterns and, as I'm going to argue, has largely done so for the worse.
+According to the [latest government statistics](https://www.gov.uk/government/statistics/transport-statistics-great-britain-2025/transport-statistics-great-britain-2024-domestic-travel#:~:text=TSGB0101%20and%20TSGB0102.-,Of%20the,-813%20billion%20passenger), 90% of the distance travelled in Great Britain takes place by road: 85% by private vehicles, 4% by bus and coach, and 1% by motorbikes and pedal bikes, while the remaining tenth is made up by rail (9%) and air (1%). This is a marked change from just a century ago, and this rise in car-centric transport and lifestyle has drastically changed our movement patterns and, as I'm going to argue, has largely done so for the worse.
 
 <p class="caption">
 <a href="https://www.gov.uk/government/statistics/transport-statistics-great-britain-2024/transport-statistics-great-britain-2023-domestic-travel#:~:text=rail%20and%20air.-,Chart%202,-%3A%20Passenger%20transport%20by">
 <img src="transport-trend.svg" alt="Between 1952 and 1990, the category of distance travelled by cars, vans and taxis per year rose significantly while other declined. Afterwards, cars, vans and taxis level off while other starts to increase slowly."></a>
-Passenger transport by cars, vans and taxis compared to other modes, measured in billion passenger kilometres per year. Great Britain, 1952 to 2023</p>
+Passenger transport by cars, vans and taxis compared to other modes, measured in billion passenger kilometres per year. Great Britain, 1952 to 2024</p>
 
 %contents%
 
@@ -116,12 +116,12 @@ It doesn't really need stating, but shared forms of transport use far less parki
 <img src="gatwick-car-train.avif" alt="An aerial view of London Gatwick Airport. The various car parks (short-stay, long-stay, holiday parking) are circled in red, and the train line in blue. The train station is located next to the South terminal, whereas the car parks are located further out to the bottom-right and up in the top-left, and take up roughly 10-20x as much space." loading="lazy"></a>
 London Gatwick Airport: red = airport parking, blue = airport train line. Note that there is an airport train service running between the two terminals</p>
 
-The above RAC foundation report states that there were over 27 million private cars in 2012, close to one for every other person, and the [Department for Transport estimates](https://www.gov.uk/government/statistics/national-travel-survey-2022/national-travel-survey-2022-household-car-availability-and-trends-in-car-trips) that 78% of households have at least one car, with 34% having two or more. With so many people owning cars, driving them around and parking them, it becomes inevitable that many places end up being designed for cars and incorporating large car parks, large stroads, and human-unfriendly designs.
+The above RAC foundation report states that there were over 27 million private cars in 2012, close to one for every other person, and the [Department for Transport estimates](https://www.gov.uk/government/statistics/national-travel-survey-2025/nts-2025-household-car-availability-and-trends-in-car-trips) that 75% of households have at least one car, with 33% having two or more. With so many people owning cars, driving them around and parking them, it becomes inevitable that many places end up being designed for cars and incorporating large car parks, large stroads, and human-unfriendly designs.
 
 <p class="caption">
-<a href="https://www.gov.uk/government/statistics/national-travel-survey-2022/national-travel-survey-2022-household-car-availability-and-trends-in-car-trips">
-<img src="household-cars.avif" alt="Graph showing the average number of cars per household in the UK between 1971 and 2022, divided into 3 categories: No car or van, One car or van, and Two or more cars or vans. Over this time period 1 car/van has remained relatively stable, going for 44% to 45% with little variation. Two or more has risen from 8% to just over 30%, plateauing in the late 2000s, and no cars of vans has done the opposite, steadily declining from 48% to stabilise at just over the 20% mark in the same time period" loading="lazy"></a>
-Number of cars per household, UK, 1971-2022</p>
+<a href="https://www.gov.uk/government/statistics/national-travel-survey-2025/nts-2025-household-car-availability-and-trends-in-car-trips">
+<img src="household-cars.svg" alt="Graph showing the average number of cars per household in the UK between 1971 and 2025, divided into 3 categories: No car or van, One car or van, and Two or more cars or vans. Over this time period 1 car/van has remained relatively stable, going for 44% to 42% with little variation. Two or more has risen from 8% to 33%, plateauing in the late 2000s, and no cars of vans has done the opposite, steadily declining from 48% to stabilise at around the 25% mark in the same time period" loading="lazy"></a>
+Number of cars per household, UK, 1971-2025</p>
 
 ### Safety
 
