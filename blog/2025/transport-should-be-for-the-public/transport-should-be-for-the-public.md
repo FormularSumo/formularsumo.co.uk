@@ -28,7 +28,7 @@ footnotes: [
 According to the [latest government statistics](https://www.gov.uk/government/statistics/transport-statistics-great-britain-2025/transport-statistics-great-britain-2024-domestic-travel#:~:text=TSGB0101%20and%20TSGB0102.-,Of%20the,-813%20billion%20passenger), 90% of the distance travelled in Great Britain takes place by road: 85% by private vehicles, 4% by bus and coach, and 1% by motorbikes and pedal bikes, while the remaining tenth is made up by rail (9%) and air (1%). This is a marked change from just a century ago, and this rise in car-centric transport and lifestyle has drastically changed our movement patterns and, as I'm going to argue, has largely done so for the worse.
 
 <p class="caption">
-<a href="https://www.gov.uk/government/statistics/transport-statistics-great-britain-2024/transport-statistics-great-britain-2023-domestic-travel#:~:text=rail%20and%20air.-,Chart%202,-%3A%20Passenger%20transport%20by">
+<a href="https://www.gov.uk/government/statistics/transport-statistics-great-britain-2025/transport-statistics-great-britain-2024-domestic-travel#:~:text=due%20to%20rounding.-,Chart%202,-%3A%20Passenger%20transport%20by">
 <img src="transport-trend.svg" alt="Between 1952 and 1990, the category of distance travelled by cars, vans and taxis per year rose significantly while other declined. Afterwards, cars, vans and taxis level off while other starts to increase slowly."></a>
 Passenger transport by cars, vans and taxis compared to other modes, measured in billion passenger kilometres per year. Great Britain, 1952 to 2024</p>
 
